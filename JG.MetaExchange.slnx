@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/SolutionFiles/">
+    <File Path=".dockerignore" />
+    <File Path=".gitignore" />
+    <File Path="Dockerfile" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JG.MetaExchange.UnitTests/JG.MetaExchange.UnitTests.csproj" />
+  </Folder>
+  <Project Path="src/JG.MetaExchange.Api/JG.MetaExchange.Api.csproj" />
+  <Project Path="src/JG.MetaExchange.Core/JG.MetaExchange.Core.csproj" />
+  <Project Path="src/JG.MetaExchange.DataAccess/JG.MetaExchange.DataAccess.csproj" />
+  <Project Path="src/JG.MetaExchange.Shared/JG.MetaExchange.Shared.csproj" />
+</Solution>
