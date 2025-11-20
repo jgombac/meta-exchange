@@ -3,7 +3,7 @@ This project contains basic implementation of matching bids and asks in a meta e
 
 ## Setup
 To set up the project, follow these steps:
-2. Run locally:
+1. Run locally:
    ```bash
    dotnet run --project src/JG.MetaExchange.Api/JG.MetaExchange.Api.csproj
    ```
@@ -12,6 +12,10 @@ To set up the project, follow these steps:
    docker build -t meta-exchange .
    docker run -p 8080:8080 meta-exchange
    ```
+3. Run unit tests:
+   ```bash
+   dotnet test
+   ``` 
 
 ## Basic Usage
 To use the meta exchange, you can use Swagger UI available at `http://localhost:8080/swagger` after running the project.
