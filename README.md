@@ -16,6 +16,10 @@ To set up the project, follow these steps:
    ```bash
    dotnet test
    ``` 
+4. Run Console app (Static matcher for order booksdefined in code):
+   ```bash
+   dotnet run --project src/JG.MetaExchange.Core/JG.MetaExchange.Core.csproj <num-order-books>
+   ``` 
 
 ## Basic Usage
 To use the meta exchange, you can use Swagger UI available at `http://localhost:8080/swagger` after running the project.
